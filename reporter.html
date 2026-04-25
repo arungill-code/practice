@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Press Reporter - Jagbani</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Merriweather', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                        punjabi: ['Noto Sans Gurmukhi', 'sans-serif'],
+                    },
+                    colors: {
+                        jagbani: {
+                            red: '#c62828',
+                            dark: '#1a1a2e',
+                            gold: '#d4a017',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans font-punjabi">
+    <!-- Header -->
+    <header class="bg-jagbani-dark text-white">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-jagbani-red px-3 py-1 font-serif text-2xl font-bold tracking-wide">JAGBANI</div>
+                <div class="hidden sm:block text-xs text-gray-300 border-l border-gray-600 pl-3">
+                    <div>Established 1978</div>
+                    <div>Punjab's Leading Daily</div>
+                </div>
+            </div>
+            <div class="text-sm text-gray-300">Friday, April 24, 2026</div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4">
+            <ul class="flex gap-6 text-sm font-medium text-gray-700 overflow-x-auto">
+                <li class="py-3 border-b-2 border-jagbani-red text-jagbani-red">Home</li>
+                <li class="py-3 border-b-2 border-transparent hover:border-gray-300 cursor-pointer">Politics</li>
+                <li class="py-3 border-b-2 border-transparent hover:border-gray-300 cursor-pointer">Punjab</li>
+                <li class="py-3 border-b-2 border-transparent hover:border-gray-300 cursor-pointer">National</li>
+                <li class="py-3 border-b-2 border-transparent hover:border-gray-300 cursor-pointer">Sports</li>
+                <li class="py-3 border-b-2 border-transparent hover:border-gray-300 cursor-pointer">Entertainment</li>
+                <li class="py-3 border-b-2 border-transparent hover:border-gray-300 cursor-pointer">Editorial</li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Reporter Profile Section -->
+    <section class="max-w-6xl mx-auto px-4 py-10">
+        <div class="bg-white rounded-lg shadow-md overflow-hidden">
+            <div class="h-32 bg-gradient-to-r from-jagbani-dark to-gray-800"></div>
+            <div class="px-6 pb-6">
+                <div class="flex flex-col sm:flex-row items-start sm:items-end -mt-16 mb-4 gap-4">
+                    <img src="https://ui-avatars.com/api/?name=Rajinder+Singh&background=c62828&color=fff&size=128" 
+                         alt="Reporter Photo" 
+                         class="w-32 h-32 rounded-full border-4 border-white shadow-lg">
+                    <div class="flex-1 pt-2 sm:pb-2">
+                        <h1 class="text-2xl font-bold text-gray-900">Rajinder Singh</h1>
+                        <p class="text-gray-600">Senior Political Correspondent</p>
+                        <p class="text-sm text-jagbani-red font-medium">Jagbani Newspaper</p>
+                    </div>
+                    <div class="flex gap-3 mt-2 sm:mt-0">
+                        <button class="px-4 py-2 bg-jagbani-red text-white rounded-md text-sm font-medium hover:bg-red-800 transition">Follow</button>
+                        <button class="px-4 py-2 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-50 transition">Contact</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+                    <div class="bg-gray-50 rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-jagbani-red">1,247</div>
+                        <div class="text-sm text-gray-600">Articles Published</div>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-jagbani-red">15</div>
+                        <div class="text-sm text-gray-600">Years Experience</div>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-jagbani-red">48</div>
+                        <div class="text-sm text-gray-600">Awards Won</div>
+                    </div>
+                </div>
+
+                <div class="mt-6 text-gray-700 leading-relaxed">
+                    <p>Rajinder Singh is a senior political correspondent at Jagbani, covering state and national politics with a focus on Punjab governance, legislative affairs, and election analysis. He has extensively covered three assembly elections and two general elections. His investigative series on rural development schemes earned the Punjab Journalists Association Award in 2023.</p>
+                </div>
+
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Politics</span>
+                    <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Investigative Journalism</span>
+                    <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Rural Affairs</span>
+                    <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Election Analysis</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Articles -->
+    <section class="max-w-6xl mx-auto px-4 pb-12">
+        <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center gap-2">
+            <span class="w-1 h-6 bg-jagbani-red rounded"></span>
+            Recent Articles
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Article 1 -->
+            <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 bg-gray-300 flex items-center justify-center">
+                    <div class="text-gray-500 text-sm font-medium">Image: Punjab Assembly Session</div>
+                </div>
+                <div class="p-5">
+                    <span class="text-xs font-semibold text-jagbani-red uppercase tracking-wider">Politics</span>
+                    <h3 class="mt-2 text-lg font-bold text-gray-900 leading-snug">Punjab Assembly Passes New Agricultural Reform Bill Amid Opposition Walkout</h3>
+                    <p class="mt-2 text-sm text-gray-600 line-clamp-3">The Punjab Legislative Assembly on Thursday passed the Agricultural Marketing Reform Bill 2026, aimed at modernizing the state's mandi system...</p>
+                    <div class="mt-4 flex items-center justify-between text-xs text-gray-500">
+                        <span>April 22, 2026</span>
+                        <span>8 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 bg-gray-300 flex items-center justify-center">
+                    <div class="text-gray-500 text-sm font-medium">Image: Canal Inspection</div>
+                </div>
+                <div class="p-5">
+                    <span class="text-xs font-semibold text-jagbani-red uppercase tracking-wider">Investigation</span>
+                    <h3 class="mt-2 text-lg font-bold text-gray-900 leading-snug">Investigation: Water Supply Discrepancies in 12 Districts Raise Questions</h3>
+                    <p class="mt-2 text-sm text-gray-600 line-clamp-3">An Jagbani investigation has found significant discrepancies between reported and actual water supply infrastructure in rural Punjab...</p>
+                    <div class="mt-4 flex items-center justify-between text-xs text-gray-500">
+                        <span>April 18, 2026</span>
+                        <span>12 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 bg-gray-300 flex items-center justify-center">
+                    <div class="text-gray-500 text-sm font-medium">Image: Election Rally</div>
+                </div>
+                <div class="p-5">
+                    <span class="text-xs font-semibold text-jagbani-red uppercase tracking-wider">Elections</span>
+                    <h3 class="mt-2 text-lg font-bold text-gray-900 leading-snug">Lok Sabha Bypolls: Three-Cornered Contest Shapes Up in Sangrur</h3>
+                    <p class="mt-2 text-sm text-gray-600 line-clamp-3">The Sangrur Lok Sabha constituency is witnessing an intense three-cornered contest with candidates from AAP, Congress, and SAD...</p>
+                    <div class="mt-4 flex items-center justify-between text-xs text-gray-500">
+                        <span>April 15, 2026</span>
+                        <span>6 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Article 4 -->
+            <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 bg-gray-300 flex items-center justify-center">
+                    <div class="text-gray-500 text-sm font-medium">Image: CM Press Conference</div>
+                </div>
+                <div class="p-5">
+                    <span class="text-xs font-semibold text-jagbani-red uppercase tracking-wider">Governance</span>
+                    <h3 class="mt-2 text-lg font-bold text-gray-900 leading-snug">CM Announces New Industrial Policy Focused on MSME Growth</h3>
+                    <p class="mt-2 text-sm text-gray-600 line-clamp-3">Chief Minister Bhagwant Mann announced a new industrial policy targeting micro, small and medium enterprises with tax incentives...</p>
+                    <div class="mt-4 flex items-center justify-between text-xs text-gray-500">
+                        <span>April 10, 2026</span>
+                        <span>5 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Article 5 -->
+            <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 bg-gray-300 flex items-center justify-center">
+                    <div class="text-gray-500 text-sm font-medium">Image: Farmer Protest</div>
+                </div>
+                <div class="p-5">
+                    <span class="text-xs font-semibold text-jagbani-red uppercase tracking-wider">Agriculture</span>
+                    <h3 class="mt-2 text-lg font-bold text-gray-900 leading-snug">Farmers Stage Dharna at Chandigarh Border Demanding MSP Guarantee</h3>
+                    <p class="mt-2 text-sm text-gray-600 line-clamp-3">Hundreds of farmers from across Punjab gathered at the Chandigarh border to demand legal guarantee for minimum support price...</p>
+                    <div class="mt-4 flex items-center justify-between text-xs text-gray-500">
+                        <span>April 8, 2026</span>
+                        <span>7 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Article 6 -->
+            <article class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition">
+                <div class="h-48 bg-gray-300 flex items-center justify-center">
+                    <div class="text-gray-500 text-sm font-medium">Image: School Opening</div>
+                </div>
+                <div class="p-5">
+                    <span class="text-xs font-semibold text-jagbani-red uppercase tracking-wider">Education</span>
+                    <h3 class="mt-2 text-lg font-bold text-gray-900 leading-snug">Punjab Government Schools See 18% Enrollment Rise After Infrastructure Push</h3>
+                    <p class="mt-2 text-sm text-gray-600 line-clamp-3">Government schools across Punjab have recorded an 18% increase in student enrollment following a massive infrastructure upgrade...</p>
+                    <div class="mt-4 flex items-center justify-between text-xs text-gray-500">
+                        <span>April 5, 2026</span>
+                        <span>6 min read</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <div class="mt-8 text-center">
+            <button class="px-6 py-3 border border-gray-300 rounded-md text-sm font-medium hover:bg-gray-50 transition">Load More Articles</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="bg-white border-t border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-4">Contact Information</h3>
+                    <ul class="space-y-3 text-sm text-gray-700">
+                        <li class="flex items-start gap-3">
+                            <span class="text-jagbani-red mt-0.5">&#9993;</span>
+                            <span>rajinder.singh@jagbani.in</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-jagbani-red mt-0.5">&#9742;</span>
+                            <span>+91 98765 43210</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-jagbani-red mt-0.5">&#9755;</span>
+                            <span>Jagbani Press Bureau, Sector 17, Chandigarh</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-4">Send a Tip</h3>
+                    <form class="space-y-3" onsubmit="event.preventDefault(); alert('Thank you for your tip!');">
+                        <input type="text" placeholder="Your Name" class="w-full px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:border-jagbani-red">
+                        <input type="email" placeholder="Your Email" class="w-full px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:border-jagbani-red">
+                        <textarea placeholder="Your message or tip..." rows="3" class="w-full px-3 py-2 border border-gray-300 rounded-md text-sm focus:outline-none focus:border-jagbani-red"></textarea>
+                        <button type="submit" class="px-4 py-2 bg-jagbani-red text-white rounded-md text-sm font-medium hover:bg-red-800 transition">Send Tip</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-jagbani-dark text-gray-400 text-sm">
+        <div class="max-w-6xl mx-auto px-4 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="bg-jagbani-red px-2 py-0.5 font-serif text-lg font-bold text-white">JAGBANI</div>
+                    <span>Punjab's Trusted Voice Since 1978</span>
+                </div>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Use</a>
+                    <a href="#" class="hover:text-white transition">Code of Ethics</a>
+                </div>
+            </div>
+            <div class="mt-4 pt-4 border-t border-gray-700 text-center text-xs">
+                &copy; 2026 Jagbani Media Group. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
